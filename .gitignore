@@ -1,0 +1,63 @@
+# test
+*[Tt][Ee][Ss][Tt]*
+
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual env
+
+.venv/
+venv/
+env/
+
+# IDE
+
+.idea/
+.vscode/
+
+# Logs
+
+log/
+*.log
+
+# Outputs (результаты работы)
+
+output.mp4
+events.csv
+summary.txt
+
+# Видео (если не хочешь хранить в репе)
+
+video/
+*.mp4
+
+# Модели
+
+*.pt
+*.onnx
+*.engine
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+
+build/
+dist/
+*.spec
+
+# Temporary
+
+*.tmp
+*.temp
+
+# Jupyter
+
+.ipynb_checkpoints/

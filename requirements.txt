@@ -1,0 +1,4 @@
+ultralytics==8.4.32
+opencv-python==4.13.0.92
+pandas==2.3.3
+lap==0.5.13
